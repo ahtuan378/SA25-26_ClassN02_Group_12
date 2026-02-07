@@ -1,0 +1,7 @@
+{
+  "name": "Quanlychuongtrinhdaotao",
+  "description": "A comprehensive training management platform for Phenikaa University, featuring organizational structure control, user management, curriculum design, and automated tuition calculation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
